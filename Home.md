@@ -1,7 +1,7 @@
 # LBASE 框架
 * 目录
 * app    主目录
- * front 分项目目录
+ * front 分项目目录* 
  * controller 控制器
  * model   数据模型层
 * config 配置
@@ -46,7 +46,8 @@
 
 ***
 
-##日志使用
+## 日志使用
+
 use Base\Facade\Log; 导入日志类
 Log::message('我是lbase'); 就可以了 非常简单
 
@@ -57,7 +58,7 @@ Log::message('我是lbase'); 就可以了 非常简单
 在 LBASE应用中，门面就是一个为容器中对象提供访问方式的类。该机制原理由 Facade 类实现。 LBASE 自带的门面，以及我们创建的自定义门面，都会继承自  Base\Facade; 基类。
 
 门面类只需要实现一个方法：getFacadeClassName。正是 getFacadeClassName 方法定义了从容器中解析什么，然后Facade 基类使用魔术方法 __callStatic() 从你的门面中调用解析对象。
-
+``
 namespace Base\Facade;
 use Base\Tool\Log as LogMessage; //此类名为日志逻辑类
 class Log extends Facade
@@ -70,7 +71,7 @@ class Log extends Facade
 然后
 use Base\Facade\Log; 导入日志类
 Log::message('我是lbase'); 就可以了 非常简单
-
+``
 
 ##有问题反馈
 在使用中有任何问题，欢迎反馈给我，可以用以下联系方式跟我交流
