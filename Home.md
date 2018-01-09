@@ -18,6 +18,8 @@
  * traits   代码复用
  * app.php  系统启动文件
 
+***
+
 
 ##数据模型使用
 * 更新 $model = new User();
@@ -42,9 +44,13 @@
 * 删除
 * User::delete('主键')  || User::where(条件)->delete()
 
+***
+
 ##日志使用
 use Base\Facade\Log; 导入日志类
 Log::message('我是lbase'); 就可以了 非常简单
+
+***
 
 ##门面使用
 门面有诸多优点，其提供了简单、易记的语法，让我们无需记住长长的类名即可使用Laravel提供的功能特性，此外，由于他们对PHP动态方法的独特用法，使得它们很容易测试。
