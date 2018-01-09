@@ -60,8 +60,8 @@ Log::message('我是lbase'); 就可以了 非常简单
 
 门面类只需要实现一个方法：getFacadeClassName。正是 getFacadeClassName 方法定义了从容器中解析什么，然后Facade 基类使用魔术方法 __callStatic() 从你的门面中调用解析对象。
 ``
-namespace Base\Facade;</br>
-use Base\Tool\Log as LogMessage; //此类名为日志逻辑类 </br>
+namespace Base\Facade;
+use Base\Tool\Log as LogMessage; //此类名为日志逻辑类 
 class Log extends Facade 
 {
  public static function getFacadeClassName()
