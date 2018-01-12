@@ -1,7 +1,7 @@
 # LBASE 框架
 * 目录
 * app    主目录
- * front 分项目目录* 
+ * front 分项目目录
  * controller 控制器
  * model   数据模型层
 * config 配置
@@ -54,11 +54,11 @@ Log::message('我是lbase'); 就可以了 非常简单
 ***
 
 ##门面使用
-``
-门面有诸多优点，其提供了简单、易记的语法，让我们无需记住长长的类名即可使用Laravel提供的功能特性，此外，由于他们对PHP动态方法的独特用</br>法，使得它们很容易测试。
-在 LBASE应用中，门面就是一个为容器中对象提供访问方式的类。该机制原理由 Facade 类实现。 LBASE 自带的门面，以及我们创建的自定义门面，都会继承自  Base\Facade; 基类。
 
-门面类只需要实现一个方法：getFacadeClassName。正是 getFacadeClassName 方法定义了从容器中解析什么，然后Facade 基类使用魔术方法 __callStatic() 从你的门面中调用解析对象。
+* 门面有诸多优点，其提供了简单、易记的语法，让我们无需记住长长的类名即可使用Laravel提供的功能特性，此外，由于他们对PHP动态方法的独特用法，使得它们很容易测试。
+* 在 LBASE应用中，门面就是一个为容器中对象提供访问方式的类。该机制原理由 Facade 类实现。 LBASE 自带的门面，以及我们创建的自定义门面，都会继承自  Base\Facade 基类。
+
+* 门面类只需要实现一个方法：getFacadeClassName。正是 getFacadeClassName 方法定义了从容器中解析什么，然后Facade 基类使用魔术方法 __callStatic() 从你的门面中调用解析对象。
 * ``
 * namespace Base\Facade;
 * use Base\Tool\Log as LogMessage; //此类名为日志逻辑类 
