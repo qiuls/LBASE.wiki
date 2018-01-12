@@ -59,19 +59,19 @@ Log::message('我是lbase'); 就可以了 非常简单
 在 LBASE应用中，门面就是一个为容器中对象提供访问方式的类。该机制原理由 Facade 类实现。 LBASE 自带的门面，以及我们创建的自定义门面，都会继承自  Base\Facade; 基类。
 
 门面类只需要实现一个方法：getFacadeClassName。正是 getFacadeClassName 方法定义了从容器中解析什么，然后Facade 基类使用魔术方法 __callStatic() 从你的门面中调用解析对象。
-``
-namespace Base\Facade;
-use Base\Tool\Log as LogMessage; //此类名为日志逻辑类 
-class Log extends Facade 
-{
- public static function getFacadeClassName()
- {
-     return LogMessage::class;
- }
-}
-然后
-use Base\Facade\Log; 导入日志类
-Log::message('我是lbase'); 就可以了 非常简单
+* ``
+* namespace Base\Facade;
+* use Base\Tool\Log as LogMessage; //此类名为日志逻辑类 
+* class Log extends Facade 
+* {
+*  public static function getFacadeClassName()
+*  {
+*      return LogMessage::class;
+*  }
+* }
+* 然后
+* use Base\Facade\Log; 导入日志类
+* Log::message('我是lbase'); 就可以了 非常简单
 ``
 
 ##有问题反馈
@@ -81,8 +81,8 @@ Log::message('我是lbase'); 就可以了 非常简单
 * QQ: 1805668790
 
 ##捐助开发者
-在兴趣的驱动下,写一个`免费`的东西，有欣喜，也还有汗水，希望你喜欢我的作品，同时也能支持一下。
-当然，有钱捧个钱场（下角的爱心标志，支持支付宝和PayPal捐助），没钱捧个人场，谢谢各位。
-[支付宝收款](https://github.com/qiuls/lin/blob/master/storage/image/20180109175947.jpg "支付宝收款")
+*  在兴趣的驱动下,写一个`免费`的东西，有欣喜，也还有汗水，希望你喜欢我的作品，同时也能支持一下。
+*  当然，有钱捧个钱场（下角的爱心标志，支持支付宝和PayPal捐助），没钱捧个人场，谢谢各位。
+*  [支付宝收款](https://github.com/qiuls/lin/blob/master/storage/image/20180109175947.jpg "支付宝收款")
 
 ## 关于作者  form  qls
