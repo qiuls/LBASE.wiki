@@ -83,22 +83,22 @@ Log::message('我是lbase'); 就可以了 非常简单
 *  
 * use Base\Route\Route; 导入路由类
 
-* Route::group(['prefix' => 'index'],function()
-* {
-*     Route::get('route','IndexController@route'); 对应路由 /index/route 
-*     Route::get('rely','IndexController@rely');
-* });
+* * Route::group(['prefix' => 'index'],function()
+* * {
+* *     Route::get('route','IndexController@route'); 对应路由 /index/route 
+* *     Route::get('rely','IndexController@rely');
+* * });
 
 
-* Route::group(['namespace' => 'V1'],function()
-* {
-*     Route::group(['namespace' => 'Test'],function()
-*     {
-*         Route::get('route','IndexController@route');对应路由 /route  对应命名空间 V1/Test/IndexController
-*         Route::get('rely','IndexController@rely');
-*     });
+* * Route::group(['namespace' => 'V1'],function()
+* * {
+* *     Route::group(['namespace' => 'Test'],function()
+* *     {
+* *         Route::get('route','IndexController@route');对应路由 /route  对应命名空间 V1/Test/IndexController
+* *         Route::get('rely','IndexController@rely');
+* *     });
 
-* });
+* * });
 
 
 ***
