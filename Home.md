@@ -5,6 +5,8 @@
  * controller 控制器
  * model   数据模型层
 * config 配置
+* route 路由文件夹
+ * Route.php 路由文件
 * public  公共文件
  * index.php 服务器指向地址
 * vardor  插件和系统文件
@@ -73,6 +75,31 @@ Log::message('我是lbase'); 就可以了 非常简单
 * use Base\Facade\Log; 导入日志类
 * Log::message('我是lbase'); 就可以了 非常简单
 ``
+
+* 路由 类似laravel的写法 
+
+* /**
+*  * 路由分组 支持命名空间 和 prefix 前缀
+*  */
+* use Base\Route\Route; 导入路由类
+
+* Route::group(['prefix' => 'index'],function()
+* {
+*     Route::get('route','IndexController@route'); 对应路由 /index/route 
+*     Route::get('rely','IndexController@rely');
+* });
+
+
+* Route::group(['namespace' => 'V1'],function()
+* {
+*     Route::group(['namespace' => 'Test'],function()
+*     {
+*         Route::get('route','IndexController@route');对应路由 /route  对应命名空间 V1/Test/IndexController
+*         Route::get('rely','IndexController@rely');
+*     });
+
+* });
+
 
 ##有问题反馈
 在使用中有任何问题，欢迎反馈给我，可以用以下联系方式跟我交流
