@@ -1,23 +1,23 @@
 # LBASE 框架
 * 目录
 * app    主目录
- * front 分项目目录
- * controller 控制器
- * model   数据模型层
+ * -front 分项目目录
+ * -controller 控制器
+ * -model   数据模型层
 * config 配置
 * route 路由文件夹
- * Route.php 路由文件
+ * -Route.php 路由文件
 * public  公共文件
- * index.php 服务器指向地址
+ * -index.php 服务器指向地址
 * vardor  插件和系统文件
 * base   系统类
- *  autoload 自动加载
- *  config   系统配置文件
- *   src     访问配置文件类
- * database.php 系统数据库配置文件
- * controller 基类控制器
- * model     系统数据模型
- * traits   代码复用
+ *  -autoload 自动加载
+ *  -config   系统配置文件
+ *   -src     访问配置文件类
+ * --database.php 系统数据库配置文件
+ * -controller 基类控制器
+ * -model     系统数据模型
+ * -traits   代码复用
  * app.php  系统启动文件
 
 ***
