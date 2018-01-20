@@ -13,8 +13,8 @@
 * base   系统类
  *  - autoload 自动加载
  *  - config   系统配置文件
- *   - src     访问配置文件类
- * -- database.php 系统数据库配置文件
+ * - src     访问配置文件类
+ * - database.php 系统数据库配置文件
  * - controller 基类控制器
  * - model     系统数据模型
  * - traits   代码复用
